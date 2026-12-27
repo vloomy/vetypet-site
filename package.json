@@ -1,0 +1,12 @@
+{
+  "name": "vetypet-site",
+  "private": true,
+  "description": "Sitio de VetyPET (GitHub Pages) + verificación de márgenes con Playwright",
+  "type": "module",
+  "scripts": {
+    "check:margins": "node tools/check-margins.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.64.0"
+  }
+}
