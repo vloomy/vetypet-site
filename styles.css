@@ -1,0 +1,62 @@
+/* VetyPET — estilos compartidos por el home y las páginas legales
+   (header sticky con navegación, tokens de la paleta aprobada, tipografías, footer) */
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+
+:root {
+  --page: #F4F7F8;
+  --surface: #FFFFFF;
+  --text: #102060;
+  --text-2: #4A5560;
+  --primary: #0F766E;
+  --tint: #E6F3F1;
+  --teal: #20C8B0;
+  --amber: #F8A818;
+  --border: #E2ECEA;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: "Atkinson Hyperlegible Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: "Plus Jakarta Sans", "Atkinson Hyperlegible Next", sans-serif; }
+
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- header ---------- */
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 10;
+}
+.nav { display: flex; align-items: center; gap: 24px; padding-block: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+.brand img { width: 40px; height: 40px; }
+.brand .word { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: 1.25rem; letter-spacing: .2px; }
+.nav .links { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+.nav .links a {
+  text-decoration: none; color: var(--text-2); font-weight: 700; font-size: .95rem;
+  padding: 8px 12px; border-radius: 999px;
+}
+.nav .links a:hover { color: var(--primary); background: var(--tint); }
+.nav .links a.cta { color: var(--surface); background: var(--primary); }
+.nav .links a.cta:hover { background: #0b5d57; color: var(--surface); }
+
+/* ---------- footer ---------- */
+footer { border-top: 1px solid var(--border); background: var(--surface); padding: 28px 0; margin-top: 48px; }
+.foot { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; color: var(--text-2); font-size: .9rem; }
+.foot nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
+.foot a { color: var(--primary); text-decoration: none; font-weight: 700; }
+.foot a:hover { text-decoration: underline; }
+
+@media (max-width: 620px) {
+  .nav .links a:not(.cta) { display: none; }
+}
+
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }

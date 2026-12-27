@@ -1,57 +1,53 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VetyPET — Política de Privacidad</title>
-<style>
-  :root { color-scheme: light; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: #1c2733;
-    background: #f6f9f8;
-    line-height: 1.65;
-    font-size: 16px;
-  }
-  header {
-    background: #ffffff;
-    border-bottom: 3px solid #0e9e8e;
-    padding: 20px 16px;
-    text-align: center;
-  }
-  header .brand { font-size: 1.4rem; font-weight: 700; color: #102060; letter-spacing: .3px; }
-  header .brand .dot { color: #0e9e8e; }
-  header .sub { font-size: .95rem; color: #5b6b70; margin-top: 2px; }
-  main { max-width: 720px; margin: 0 auto; padding: 28px 20px 48px; }
-  h1 { font-size: 1.5rem; color: #102060; margin: 0 0 4px; }
-  .vigencia { color: #5b6b70; font-size: .92rem; margin-bottom: 24px; }
-  h2 { font-size: 1.12rem; color: #0e7c70; margin: 28px 0 8px; }
-  p { margin: 10px 0; }
-  ul { margin: 8px 0 12px; padding-left: 22px; }
-  li { margin: 5px 0; }
-  a { color: #0e7c70; }
-  .card {
-    background: #ffffff;
-    border: 1px solid #e2ecea;
-    border-radius: 12px;
-    padding: 24px 22px;
-  }
-  footer {
-    max-width: 720px; margin: 0 auto; padding: 0 20px 40px;
-    color: #5b6b70; font-size: .9rem;
-  }
-  footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VetyPET — Política de Privacidad</title>
+  <meta name="description" content="Política de privacidad de VetyPET: cómo se manejan tus datos, almacenamiento en tu dispositivo y publicidad de Google AdMob.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    main { max-width: 760px; margin: 0 auto; padding-block: 40px 56px; padding-inline: 24px; }
+    h1 { font-size: 1.7rem; color: var(--text); margin: 0 0 4px; }
+    .vigencia { color: var(--text-2); font-size: .95rem; margin-bottom: 24px; }
+    h2 { font-size: 1.2rem; color: var(--text); margin: 30px 0 8px; }
+    p { margin: 10px 0; }
+    ul { margin: 8px 0 12px; padding-left: 22px; }
+    li { margin: 5px 0; }
+    a { color: var(--primary); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 4px 16px rgba(16,32,96,.06);
+      padding: 28px 26px;
+    }
+    @media (max-width: 480px) {
+      .card { padding: 22px 18px; }
+    }
+  </style>
 </head>
 <body>
+
 <header>
-  <a href="/" style="text-decoration:none">
-    <div class="brand"><img src="assets/logo.png" alt="" style="width:44px;height:44px;vertical-align:-10px;margin-right:8px;">VetyPET<span class="dot"> ● </span></div>
-  </a>
-  <div class="sub">Organiza el cuidado de tus mascotas · <a href="/" style="text-decoration:none;font-weight:700;">Inicio</a></div>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <img src="assets/logo.png" alt="Logo de VetyPET">
+      <span class="word">VetyPET</span>
+    </a>
+    <nav class="links" aria-label="Navegación principal">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#descarga">Descarga</a>
+      <a href="/#contacto">Contacto</a>
+      <a class="cta" href="/#descarga">Muy pronto</a>
+    </nav>
+  </div>
 </header>
+
 <main>
 <div class="card">
 <h1>Política de Privacidad</h1>
@@ -105,10 +101,16 @@
 <p>Preguntas sobre esta política: <a href="mailto:vloomy.peru@gmail.com">vloomy.peru@gmail.com</a></p>
 </div>
 </main>
+
 <footer>
-  <nav>
-    <a href="terminos.html">Términos y Condiciones de Uso</a>
-  </nav>
+  <div class="wrap foot">
+    <span>© 2026 VetyPET</span>
+    <nav aria-label="Enlaces legales">
+      <a href="privacidad.html">Política de Privacidad</a>
+      <a href="terminos.html">Términos y Condiciones</a>
+    </nav>
+  </div>
 </footer>
+
 </body>
 </html>
